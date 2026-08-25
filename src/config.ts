@@ -15,79 +15,128 @@ export const config = {
         description: "I'm Suleiman Matouq, a Bachelor of Computer Science student at the University of Guelph with a 3.9/4.0 GPA. My main interests are software development, full-stack applications, backend systems, automation, and AI-assisted workflows. Through co-op experiences in software development, IT services, quality assurance, and innovation technology, I've built a strong foundation in writing reliable code, testing applications, improving user workflows, and solving real-world technical problems."
     },
 experiences: [
-        {
-            position: "Innovation & Technology Enablement, FASTtech Co-op",
-            company: "Chartwell Retirement Residences",
-            period: "May 2026 - Present",
-            location: "Mississauga, Canada",
-            description: "Supporting development, QA testing, resident onboarding, and usability improvements for a resident-facing platform focused on meals, events, activities, announcements, and updates.",
-            responsibilities: [
-                "Supporting development and QA testing for a resident-facing platform used for meals, events, activities, announcements, and updates",
-                "Testing app workflows, documenting defects, and validating usability improvements across resident and admin features",
-                "Using AI-assisted development and prototyping tools to support feature refinement, workflow testing, and UX improvements",
-                "Assisting residents with app onboarding, feature walkthroughs, troubleshooting, and feedback collection during site visits"
-            ],
-            technologies: ["QA Testing", "UX Testing", "AI-Assisted Development", "Workflow Testing", "Resident Support", "Product Feedback"]
-        },
-        {
-            position: "Software Quality Assurance Analyst Co-op",
-            company: "Sonova",
-            period: "September 2025 - December 2025",
-            location: "Kitchener, Canada",
-            description: "Performed hands-on QA testing for hearing aids and companion mobile applications across iOS and Android, supporting reliable releases through defect documentation and test execution.",
-            responsibilities: [
-                "Performed hands-on QA testing for hearing aids and companion mobile applications across iOS and Android",
-                "Executed functional, regression, and end-to-end test cases while tracking QA work and documentation in Jira",
-                "Logged reproducible defects with clear steps, screenshots, screen recordings, and device/app logs for debugging",
-                "Collaborated with developers and QA team members to communicate issues, verify fixes, and support releases"
-            ],
-            technologies: ["QA Testing", "Jira", "iOS", "Android", "Regression Testing", "End-to-End Testing", "Defect Tracking"]
-        },
-        {
-            position: "Software Developer & IT Services Co-op",
-            company: "Chartwell Retirement Residences",
-            period: "May 2025 - August 2025",
-            location: "Mississauga, Canada",
-            description: "Built automation tools and supported IT operations by improving data workflows, reducing manual entry, and assisting with Windows laptop provisioning and deployment.",
-            responsibilities: [
-                "Built a Python automation script using API lookups to auto-populate internal shipping forms and reduce manual entry",
-                "Automated repetitive data workflows and validated records across a high-volume internal database",
-                "Supported IT operations by provisioning, reimaging, and deploying Windows laptops across business locations"
-            ],
-            technologies: ["Python", "APIs", "Automation", "Data Validation", "Windows", "IT Support"]
-        }
+  {
+    position: "Innovation & Technology Enablement, FASTtech Co-op",
+    company: "Chartwell Retirement Residences",
+    period: "May 2026 - August 2026",
+    location: "Mississauga, Canada",
+
+    description:
+      "Supported development and validation of resident-facing digital workflows using AI-assisted prototyping, API testing, functional testing, and technical debugging.",
+
+    responsibilities: [
+      "Reduced feature iteration time by 25% using AI-assisted tools to prototype and validate resident-facing workflows",
+      "Managed functional and regression test cases in Jira, tracking defects across web kiosk and mobile releases",
+      "Validated REST APIs with Postman to identify data inconsistencies across resident and admin workflows",
+      "Used Chrome DevTools to reproduce UI defects and capture technical evidence for developer triage"
     ],
+
+    technologies: [
+      "Jira",
+      "Postman",
+      "REST APIs",
+      "Chrome DevTools",
+      "Functional Testing",
+      "Regression Testing",
+      "AI-Assisted Development"
+    ]
+  },
+
+  {
+    position: "Software Quality Assurance Analyst Co-op",
+    company: "Sonova",
+    period: "September 2025 - December 2025",
+    location: "Kitchener, Canada",
+
+    description:
+      "Performed software quality assurance testing across iOS and Android applications and BLE-connected hearing devices, focusing on reproducible defect reporting, regression testing, and release validation.",
+
+    responsibilities: [
+      "Reduced developer debugging time by 75% through standardized defect reporting in Jira with logs and recordings",
+      "Executed regression tests across iOS and Android for BLE pairing, onboarding, device controls, and connectivity",
+      "Captured device and application logs, screenshots, and recordings to isolate failures and accelerate defect triage",
+      "Validated firmware and application state transitions across reconnects and program changes, then verified fixes"
+    ],
+
+    technologies: [
+      "Jira",
+      "iOS",
+      "Android",
+      "BLE",
+      "Regression Testing",
+      "Defect Tracking",
+      "Application Logs",
+      "Firmware Testing"
+    ]
+  },
+
+  {
+    position: "Software Developer & IT Services Co-op",
+    company: "Chartwell Retirement Residences",
+    period: "May 2025 - August 2025",
+    location: "Mississauga, Canada",
+
+    description:
+      "Developed automation solutions using Python, APIs, and Azure OpenAI while supporting enterprise IT operations and Windows device deployment.",
+
+    responsibilities: [
+      "Automated 4+ email categories using Python, REST APIs, and Azure OpenAI, reducing processing time by 50%",
+      "Used Azure OpenAI and ChatGPT to classify and route invoices, statements, spam, and out-of-office emails",
+      "Reduced shipping-form entry time by 90% using Python and APIs to populate records and flag inconsistent data",
+      "Provisioned and reimaged Windows laptops, deployed software, and resolved hardware and IT service tickets"
+    ],
+
+    technologies: [
+      "Python",
+      "REST APIs",
+      "Azure OpenAI",
+      "ChatGPT",
+      "Automation",
+      "Windows",
+      "IT Support",
+      "Data Validation"
+    ]
+  }
+],
     projects: [
-        {
-            id: 1,
-            title: "AI-Powered Email Automation Workflow",
-            category: "AI / Automation",
-            technologies: "Python, REST APIs, Azure OpenAI, ChatGPT API, Data Parsing",
-            image: "/images/ai-email-automation.png",
-            description: "Built a desktop email automation workflow using Python, REST APIs, and Azure-based AI services to process and classify high-volume mailbox data into categories such as invoices, statements, spam, and out-of-office replies."
-        },
-        {
-            id: 2,
-            title: "Scalable Multi-User Backend Platform",
-            category: "Backend / Cloud",
-            technologies: "Spring Boot, Node.js, SQL, NoSQL, Docker, AWS, REST APIs",
-            image: "/images/backend-platform.png",
-            description: "Engineered a scalable backend platform for authenticated multi-user access with RESTful APIs, CRUD operations, filtering, pagination, validation, structured error handling, and Docker-based AWS deployment."
-        },
-        {
-            id: 3,
-            title: "Full-Stack Asset Management System",
-            category: "Full Stack",
-            technologies: "React, Node.js, APIs, Authentication, Role-Based Access",
-            image: "/images/asset-management-system.png",
-            description: "Developed a full-stack web application to track assets, assignments, and inventory status across users and locations, including responsive dashboard views, search, filtering, authentication, CRUD features, and role-based access."
-        }
-    ],
+  {
+    id: 1,
+    title: "CodeSync",
+    category: "Full Stack / Real-Time Systems",
+    technologies:
+      "TypeScript, Next.js, WebSockets, Redis, PostgreSQL, Docker, AWS",
+    image: "/images/codesync.png",
+    description:
+      "Built a collaborative code editor supporting 50+ concurrent users with sub-200 ms synchronization. Implemented real-time communication using WebSockets, Redis-managed sessions and message distribution, and a CRDT-based conflict-resolution engine for simultaneous edits. Containerized the application with Docker and deployed services to AWS with automated testing through GitHub Actions."
+  },
+
+  {
+    id: 2,
+    title: "Secure Multi-User Data Platform",
+    category: "Backend / Cloud",
+    technologies:
+      "Spring Boot, Node.js, MySQL, MongoDB, Docker, AWS",
+    image: "/images/secure-multi-user-data-platform.png",
+    description:
+      "Developed a secure multi-user backend platform with Spring Boot and Node.js, reducing environment setup and deployment time by 40% through Docker and automated AWS deployments. Built REST APIs with CRUD operations, search, filtering, pagination, validation, structured error handling, and token-based authentication with access controls."
+  },
+
+  {
+    id: 3,
+    title: "AssetTrack",
+    category: "Full Stack",
+    technologies:
+      "React, Node.js, MySQL, JavaScript, HTML, CSS",
+    image: "/images/assettrack.png",
+    description:
+      "Developed a full-stack asset management system that reduced record lookup time by 40% by centralizing assets, assignments, inventory, users, and locations. Built responsive dashboards with React, search and inventory filters, Node.js and MySQL backend services, CRUD operations, and user authentication with access controls."
+  }
+],
 
     contact: {
         email: "suliemanmatouq@gmail.com",
         github: "https://github.com/suliemanmatouq",
-        linkedin: "https://www.linkedin.com/in/suleiman-matouq-776001311/",
+        linkedin: "https://www.linkedin.com/in/suleimanmatouq/",
         twitter: "",
         facebook: "",
         instagram: ""

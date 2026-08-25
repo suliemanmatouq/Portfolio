@@ -269,3 +269,217 @@
     justify-content: left;
   }
 }
+
+/* =========================================
+   UPDATED CAREER / EXPERIENCE LAYOUT
+   ========================================= */
+
+.career-info {
+  position: relative;
+  width: 100%;
+  margin-top: 70px;
+}
+
+.career-info-box {
+  display: grid;
+  grid-template-columns: 44% 56%;
+  width: 100%;
+  min-height: 290px;
+  padding: 35px 0;
+  align-items: start;
+  position: relative;
+}
+
+/* LEFT SIDE: ROLE + DATE */
+.career-info-in {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 190px;
+  column-gap: 40px;
+  align-items: start;
+  padding-right: 85px;
+}
+
+.career-role {
+  max-width: 300px;
+}
+
+.career-role h4 {
+  font-size: clamp(24px, 2vw, 34px);
+  line-height: 0.92;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+}
+
+.career-role h5 {
+  font-size: 18px;
+  line-height: 1.35;
+  margin: 0;
+  font-weight: 400;
+}
+
+.career-info-in h3 {
+  font-size: clamp(38px, 3.4vw, 54px);
+  line-height: 0.9;
+  margin: 0;
+  font-weight: 400;
+  max-width: 190px;
+}
+
+/* RIGHT SIDE: DESCRIPTION + BULLETS */
+.career-description {
+  padding-left: 100px;
+  padding-right: 40px;
+  max-width: 760px;
+}
+
+.career-description > p {
+  margin: 0 0 18px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 650px;
+  opacity: 0.82;
+}
+
+.career-responsibilities {
+  margin: 0;
+  padding-left: 20px;
+  max-width: 720px;
+}
+
+.career-responsibilities li {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 7px;
+  padding-left: 4px;
+}
+
+.career-responsibilities li:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 1100px) {
+  .career-info-box {
+    grid-template-columns: 45% 55%;
+    min-height: 320px;
+  }
+
+  .career-info-in {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-right: 55px;
+  }
+
+  .career-description {
+    padding-left: 65px;
+    padding-right: 25px;
+  }
+
+  .career-info-in h3 {
+    font-size: 42px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+  .career-info {
+    margin-top: 45px;
+  }
+
+  .career-info-box {
+    display: block;
+    min-height: auto;
+    padding: 45px 0;
+  }
+
+  .career-info-in {
+    display: block;
+    padding: 0;
+  }
+
+  .career-role {
+    max-width: 100%;
+  }
+
+  .career-role h4 {
+    font-size: 27px;
+    line-height: 1;
+  }
+
+  .career-role h5 {
+    font-size: 17px;
+  }
+
+  .career-info-in h3 {
+    margin-top: 18px;
+    font-size: 38px;
+    max-width: none;
+  }
+
+  .career-description {
+    padding: 0;
+    margin-top: 28px;
+    max-width: 100%;
+  }
+
+  .career-description > p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .career-responsibilities {
+    padding-left: 18px;
+  }
+
+  .career-responsibilities li {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+}
+
+/* FIX EXPERIENCE DESCRIPTION WIDTH + ALIGNMENT */
+
+.career-description {
+  width: 100%;
+  max-width: none;
+  padding-left: 110px;
+  padding-right: 50px;
+  box-sizing: border-box;
+}
+
+.career-description > p {
+  width: 100% !important;
+  max-width: 720px !important;
+  min-width: 0 !important;
+
+  margin: 0 0 22px 0;
+
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+
+  opacity: 0.75;
+}
+
+.career-responsibilities {
+  width: 100%;
+  max-width: 760px;
+  margin: 0;
+  padding-left: 23px;
+}
+
+.career-responsibilities li {
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
